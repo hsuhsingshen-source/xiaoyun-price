@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29 19:42",
-  "lowest_twd": 5200,
+  "updated": "2026-11-29 20:46",
+  "lowest_twd": 5880,
   "results": [
     {
       "name": "momo購物網(公司貨)",
@@ -36,7 +36,7 @@
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "PChome 24h(DMAAPP)",
@@ -45,7 +45,7 @@
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "PChome 24h(SVI 小雲盒子)",
@@ -54,7 +54,7 @@
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "小雲台灣 svi.tw",
@@ -63,7 +63,7 @@
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "台灣優質數位(授權代理)",
@@ -72,97 +72,97 @@
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
-      "name": "BigGo:Yahoo拍賣(Y5396782656)",
-      "url": "https://biggo.com.tw/r/?i=tw_bid_ybid&id=101527733343&purl=https%3A%2F%2Ftw.bid.yahoo.com%2Fitem%2F101527733343&lb=adquery&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.niYhZ-jto9-g_PEN4VsrnEueE2Q-KPaGOdZf2wiclLI",
+      "name": "BigGo:Yahoo購物中心",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12255567&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E9%9B%BB%E8%A6%96%E6%A9%9F%E4%B8%8A%E7%9B%92-12255567.html&lb=adquery&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.omaGNYq8UNR4m-zCFoxbwe4r76xWg0g6sxqVWdumKJs",
       "currency": "TWD",
-      "price": 5200.0,
-      "price_twd": 5200,
+      "price": 5880.0,
+      "price_twd": 5880,
+      "error": null,
+      "is_lowest": true
+    },
+    {
+      "name": "BigGo:酷澎 Coupang",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=706733760364606&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D706733760364606%26ctag%3D706733760364606%26itemId%3D706733760331841%26vendorItemId%3D706733760430105%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D706733760364606%2526itemId%253D706733760331841%2526vendorItemId%253D706733760430105%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.X5TVnEBEvaK5pSbmBkpXUo1DIsez7lXFd7YiwiXVoLU",
+      "currency": "TWD",
+      "price": 5880.0,
+      "price_twd": 5880,
       "error": null,
       "is_lowest": true
     },
     {
       "name": "BigGo:Yahoo購物中心",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12255567&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E9%9B%BB%E8%A6%96%E6%A9%9F%E4%B8%8A%E7%9B%92-12255567.html&lb=adquery&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.xrl-wBdFyipJ7bnw8G3KiSgnzk6fCXyIGgmD_2Iysc8",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12255567&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E9%9B%BB%E8%A6%96%E6%A9%9F%E4%B8%8A%E7%9B%92-12255567.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.37WYaMDD_tmoIpUinKlbAtfzNKDjldowbi8ZLuTd2_A",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
-    },
-    {
-      "name": "BigGo:酷澎 Coupang",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=706733760364606&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D706733760364606%26ctag%3D706733760364606%26itemId%3D706733760331841%26vendorItemId%3D706733760430105%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D706733760364606%2526itemId%253D706733760331841%2526vendorItemId%253D706733760430105%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.dS54MeLP9LkqD-1s6cakrkcblitErB3lap2Kc2yHnUs",
-      "currency": "TWD",
-      "price": 5880.0,
-      "price_twd": 5880,
-      "error": null,
-      "is_lowest": false
-    },
-    {
-      "name": "BigGo:Yahoo購物中心",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12255567&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E9%9B%BB%E8%A6%96%E6%A9%9F%E4%B8%8A%E7%9B%92-12255567.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.efErYO5PovWn1JZAw6GkvHOtE8ImQCErWHU4T0P8gGo",
-      "currency": "TWD",
-      "price": 5880.0,
-      "price_twd": 5880,
-      "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:樂天市場(強尼拍賣)",
-      "url": "https://biggo.com.tw/r/?i=tw_pmall_rakuten&id=johnny-shop_M20K4YFJT&purl=https%3A%2F%2Fwww.rakuten.com.tw%2Fshop%2Fjohnny-shop%2Fproduct%2Fm20k4yfjt%2F&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.j862ckyevF9ZKbCG4xiHSm9e_HOURFhHcmBEk8BA3nA",
+      "url": "https://biggo.com.tw/r/?i=tw_pmall_rakuten&id=johnny-shop_M20K4YFJT&purl=https%3A%2F%2Fwww.rakuten.com.tw%2Fshop%2Fjohnny-shop%2Fproduct%2Fm20k4yfjt%2F&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.WSTwz8AbFcfJTMufRkH9mj6_8BmB4SJN4z0WDvc4Xv0",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:iOPEN Mall(皇奕科技)",
-      "url": "https://biggo.com.tw/r/?i=tw_mall_iopenmall&id=P1405201289171&purl=https%3A%2F%2Fmall.iopenmall.tw%2F014052%2Findex.php%3Faction%3Dproduct_detail%26prod_no%3DP1405201289171&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.-HmPMbN53Aftpyt70vmEIBqAJKHrkLvoC96qhfjS4h0",
+      "url": "https://biggo.com.tw/r/?i=tw_mall_iopenmall&id=P1405201289171&purl=https%3A%2F%2Fmall.iopenmall.tw%2F014052%2Findex.php%3Faction%3Dproduct_detail%26prod_no%3DP1405201289171&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.UBhKyZSo_IOxaxyyi2Rkt2CFLoSUzTp-_3LPK0TSzGY",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:酷澎 Coupang",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=729196951027844&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D729196951027844%26ctag%3D729196951027844%26itemId%3D729196951093384%26vendorItemId%3D729196951093358%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D729196951027844%2526itemId%253D729196951093384%2526vendorItemId%253D729196951093358%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.WdyIrD3AiAXKM9Ls_qmdjwqfFqCIpELP3I9sBIL8tkg",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=729196951027844&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D729196951027844%26ctag%3D729196951027844%26itemId%3D729196951093384%26vendorItemId%3D729196951093358%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D729196951027844%2526itemId%253D729196951093384%2526vendorItemId%253D729196951093358%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.-iZshW4nlluCMoaE5mrv-mLj3B7g7-HYlCWT3Z4zZq8",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:Yahoo購物中心",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12241070&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E6%99%BA%E6%85%A7%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%A6%96%E7%9B%92-%E8%B2%B7%E5%B0%B1%E9%80%81%E7%A6%AE%E5%8C%85%E7%B5%84%E5%90%88-3%E9%81%B81-%E9%A1%8F%E8%89%B2%E9%9A%A8%E6%A9%9F%E8%B4%88%E9%80%81-%E9%80%81%E5%AE%8C%E7%82%BA%E6%AD%A2-12241070.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.Qi1DfNbGJQDKFMDon-_eLqLnoS_1af0XZY6OPXLlZME",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12241070&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD-%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-%E6%99%BA%E6%85%A7%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%A6%96%E7%9B%92-%E8%B2%B7%E5%B0%B1%E9%80%81%E7%A6%AE%E5%8C%85%E7%B5%84%E5%90%88-3%E9%81%B81-%E9%A1%8F%E8%89%B2%E9%9A%A8%E6%A9%9F%E8%B4%88%E9%80%81-%E9%80%81%E5%AE%8C%E7%82%BA%E6%AD%A2-12241070.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.JARzIGhz5bz3F8f6CHotNKkJ61dErVL4sQy_UwfYw3M",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:Yahoo購物中心",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=11329195&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-10P-4K-%E6%97%97%E8%89%A6%E8%AA%9E%E9%9F%B3%E9%9B%BB%E8%A6%96%E7%9B%92-%E7%B6%B2%E8%B7%AF%E6%95%B8%E4%BD%8D-%E6%99%BA%E6%85%A7%E6%A9%9F%E9%A0%82%E7%9B%92-%E5%AE%89%E5%8D%93%E6%A9%9F%E4%B8%8A%E7%9B%92-Netfl-11329195.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.BrESnpbEU-b4fVZE9RzX-V_S7t4xFLMj0i6uGScWhc4",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=11329195&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-10P-4K-%E6%97%97%E8%89%A6%E8%AA%9E%E9%9F%B3%E9%9B%BB%E8%A6%96%E7%9B%92-%E7%B6%B2%E8%B7%AF%E6%95%B8%E4%BD%8D-%E6%99%BA%E6%85%A7%E6%A9%9F%E9%A0%82%E7%9B%92-%E5%AE%89%E5%8D%93%E6%A9%9F%E4%B8%8A%E7%9B%92-Netfl-11329195.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.DAg8IfYqaxCu1s9_ncPMssqxWQqbYD-EvFiCFzeykZc",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
     },
     {
       "name": "BigGo:酷澎 Coupang",
-      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=729896242151434&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D729896242151434%26ctag%3D729896242151434%26itemId%3D729896242135053%26vendorItemId%3D729896238055510%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D729896242151434%2526itemId%253D729896242135053%2526vendorItemId%253D729896238055510%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796038945.NPrgau6Hv68AkgAdCXfzF0edTn02G67-P1qI-SE1C-U",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_coupang&id=729896242151434&purl=https%3A%2F%2Fcoupang.onelink.me%2FyowQ%3FpageKey%3D729896242151434%26ctag%3D729896242151434%26itemId%3D729896242135053%26vendorItemId%3D729896238055510%26pid%3Dcoupang_partners%26c%3DAF8782393%26is_retargeting%3Dtrue%26af_reengagement_window%3D7d%26af_c_id%3DAF8782393%26af_sub5%3DTWAFSDP%26af_click_lookback%3D7d%26deep_link_value%3Dcoupang%253A%252F%252Fproduct%253FpId%253D729896242151434%2526itemId%253D729896242135053%2526vendorItemId%253D729896238055510%26af_r%3Dhttps%253A%252F%252Flink.tw.coupang.com%252Fre2%252FTWAFSDP%253Flptag%253DAF8782393&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.oOjF5LoAr0goEBT5FOYW_-6mAiDGM-cJPzOnTq3glzM",
       "currency": "TWD",
       "price": 5880.0,
       "price_twd": 5880,
       "error": null,
-      "is_lowest": false
+      "is_lowest": true
+    },
+    {
+      "name": "BigGo:Yahoo購物中心",
+      "url": "https://biggo.com.tw/r/?i=tw_pec_ybuy&id=12284664&purl=https%3A%2F%2Ftw.buy.yahoo.com%2Fgdsale%2FSVICLOUD%E5%B0%8F%E9%9B%B2%E7%9B%92%E5%AD%90-15P-4K%E8%AA%9E%E9%9F%B3%E6%99%BA%E6%85%A7%E9%9B%BB%E8%A6%96%E7%9B%92-%E5%AE%89%E5%8D%93%E6%A9%9F%E4%B8%8A%E7%9B%92-12284664.html&lb=product_searchpage&q=%E5%B0%8F%E9%9B%B215P&rs=1796042822.lkgcCu96Ai5v168pzmD4noNaRa6dke1GDFdAgPJficg",
+      "currency": "TWD",
+      "price": 5880.0,
+      "price_twd": 5880,
+      "error": null,
+      "is_lowest": true
     }
   ]
 }
